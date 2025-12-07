@@ -1,0 +1,5 @@
+{
+  "name": "Komic-Konnect",
+  "description": "A sophisticated 10-panel comic strip generator that transforms your photos into consistent comic characters using Gemini AI.",
+  "requestFramePermissions": []
+}
